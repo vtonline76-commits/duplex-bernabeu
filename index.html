@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Dúplex Bernabéu · Madrid</title>
+<meta name="description" content="Dúplex de dos plantas con terraza y piscina privada junto al Estadio Santiago Bernabéu, Paseo de la Castellana, Madrid. Comercialización en exclusiva por Collective.">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="icon" href="data:,">
+<script>
+  // Arranca lo crítico sin esperar a main.js:
+  //  - versión: "p" móvil en vertical / "d" horizontal (misma regla que main.js)
+  //  - formato: AVIF si el navegador lo entiende (58 % menos peso), si no WebP
+  //  - descarga ya la portada y la capa ligera del primer recorrido
+  (function () {
+    var root = document.documentElement;
+    var t = innerHeight > innerWidth * 1.4 ? "p" : "d";
+    root.setAttribute("data-tier", t);
+    function preload(href, as, prio) {
+      var l = document.createElement("link");
+      l.rel = "preload"; l.as = as; l.href = href;
+      l.setAttribute("fetchpriority", prio);
+      if (as === "fetch") l.crossOrigin = "anonymous";
+      document.head.appendChild(l);
+    }
+    preload("frames/v4/" + t + "/poster.webp", "image", "high");
+    window.__fmt = new Promise(function (resolve) {
+      var done = false;
+      function go(f) {
+        if (done) return;
+        done = true;
+        root.setAttribute("data-fmt", f);
+        preload("frames/v4/" + f + "/" + t + "/s1-lo.bin", "fetch", "high");
+        resolve(f);
+      }
+      var img = new Image();
+      img.onload = function () { go(img.width === 2 ? "avif" : "webp"); };
+      img.onerror = function () { go("webp"); };
+      setTimeout(function () { go("webp"); }, 500);
+      img.src = "data:image/avif;base64,AAAAIGZ0eXBhdmlmAAAAAGF2aWZtaWYxbWlhZk1BMUIAAAD5bWV0YQAAAAAAAAAvaGRscgAAAAAAAAAAcGljdAAAAAAAAAAAAAAAAFBpY3R1cmVIYW5kbGVyAAAAAA5waXRtAAAAAAABAAAAHmlsb2MAAAAARAAAAQABAAAAAQAAASEAAAATAAAAKGlpbmYAAAAAAAEAAAAaaW5mZQIAAAAAAQAAYXYwMUNvbG9yAAAAAGppcHJwAAAAS2lwY28AAAAUaXNwZQAAAAAAAAACAAAAAgAAABBwaXhpAAAAAAMICAgAAAAMYXYxQ4EADAAAAAATY29scm5jbHgAAgACAAIAAAAAF2lwbWEAAAAAAAAAAQABBAECgwQAAAAbbWRhdAoFGAA2wCAyChyAAABYAABABMA=";
+    });
+  })();
+</script>
+<link rel="preload" href="frames/v4/manifest.json" as="fetch" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-brand">DÚPLEX&nbsp;BERNABÉU</div>
+  <div class="nav-right">
+    <span class="nav-loc">Paseo de la Castellana · Madrid</span>
+    <a class="nav-cta" href="https://wa.me/34667422907?text=Hola%2C%20me%20interesa%20el%20d%C3%BAplex%20junto%20al%20Bernab%C3%A9u.%20Me%20gustar%C3%ADa%20solicitar%20una%20visita." target="_blank" rel="noopener">Solicitar visita</a>
+  </div>
+</header>
+
+<!-- ============ SCRUB 1 · PLANTA 1 ============ -->
+<section class="scrub" id="scrub1">
+  <div class="scrub-sticky">
+    <canvas id="canvas1" class="scrub-video" aria-hidden="true"></canvas>
+    <div class="scrub-vignette"></div>
+
+    <!-- Hero (progress 0 – 0.14) -->
+    <div class="overlay hero-overlay" data-video="1" data-from="0" data-to="0.14" style="opacity:1;--dy:0px">
+      <p class="eyebrow">Vivienda exclusiva · Junto al Estadio Santiago Bernabéu</p>
+      <h1>Dúplex<br>Bernabéu</h1>
+      <p class="hero-sub">Dos plantas. Terraza con piscina privada.<br>El corazón de la Castellana.</p>
+      <div class="scroll-hint"><span></span>Desliza para recorrer la casa</div>
+    </div>
+
+    <!-- Caption: salón (0.2 – 0.42) -->
+    <div class="overlay caption caption-left" data-video="1" data-from="0.20" data-to="0.42">
+      <span class="cap-num">Planta 1</span>
+      <h2>Salón y comedor<br>de doble amplitud</h2>
+      <p>Un frente continuo de estancias abiertas al balcón corrido, con luz natural durante todo el día.</p>
+    </div>
+
+    <!-- Caption: sala de estar (0.48 – 0.68) -->
+    <div class="overlay caption caption-right" data-video="1" data-from="0.48" data-to="0.68">
+      <span class="cap-num">Planta 1</span>
+      <h2>Sala de estar<br>independiente</h2>
+      <p>Tres ambientes de día diferenciados y una escalera de caracol que articula la vivienda.</p>
+    </div>
+
+    <!-- Caption: dormitorios (0.74 – 0.95) -->
+    <div class="overlay caption caption-left" data-video="1" data-from="0.74" data-to="0.95">
+      <span class="cap-num">Planta 1</span>
+      <h2>Dos dormitorios,<br>dos baños</h2>
+      <p>Dormitorio principal con baño en suite, vestidor de armarios y balcón propio.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BANDA INTERMEDIA ============ -->
+<section class="band">
+  <div class="band-facts">
+    <div class="fact"><span class="fact-n">2</span><span class="fact-l">Plantas</span></div>
+    <div class="fact"><span class="fact-n">2</span><span class="fact-l">Dormitorios</span></div>
+    <div class="fact"><span class="fact-n">3</span><span class="fact-l">Baños</span></div>
+    <div class="fact"><span class="fact-n">1</span><span class="fact-l">Piscina privada</span></div>
+  </div>
+  <h2 class="band-title">Subimos a la 2ª planta</h2>
+  <p class="band-sub">Cocina abierta, terraza panorámica y piscina privada</p>
+  <div class="band-arrow">↓</div>
+</section>
+
+<!-- ============ SCRUB 2 · PLANTA 2 ============ -->
+<section class="scrub" id="scrub2">
+  <div class="scrub-sticky">
+    <canvas id="canvas2" class="scrub-video" aria-hidden="true"></canvas>
+    <div class="scrub-vignette"></div>
+
+    <!-- Caption: cocina (0.05 – 0.28) -->
+    <div class="overlay caption caption-left" data-video="2" data-from="0.05" data-to="0.28">
+      <span class="cap-num">Planta 2</span>
+      <h2>Cocina-comedor<br>con despensa</h2>
+      <p>Segunda cocina completa en la planta superior, pensada para vivir la terraza todo el año.</p>
+    </div>
+
+    <!-- Caption: terraza (0.35 – 0.6) -->
+    <div class="overlay caption caption-right" data-video="2" data-from="0.35" data-to="0.60">
+      <span class="cap-num">Planta 2</span>
+      <h2>Terraza<br>panorámica</h2>
+      <p>Un espacio exterior privado en plena Castellana, con sunroom acristalado y zona de estar.</p>
+    </div>
+
+    <!-- Caption: piscina (0.68 – 0.95) -->
+    <div class="overlay caption caption-left" data-video="2" data-from="0.68" data-to="0.95">
+      <span class="cap-num">Planta 2</span>
+      <h2>Piscina<br>privada</h2>
+      <p>Piscina propia en la azotea. Un privilegio único a metros del Santiago Bernabéu.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANOS ============ -->
+<section class="planos" id="planos">
+  <div class="section-head">
+    <p class="eyebrow">La distribución</p>
+    <h2>Planos de la vivienda</h2>
+  </div>
+
+  <div class="plano-grid">
+    <article class="plano-card">
+      <div class="plano-img"><img src="assets/planta1.webp" alt="Plano Planta 1" width="1600" height="1185" loading="lazy" decoding="async"></div>
+      <div class="plano-info">
+        <h3>Planta 1 · Zona de día y noche</h3>
+        <ul>
+          <li>Salón y comedor abiertos al balcón corrido</li>
+          <li>Sala de estar independiente</li>
+          <li>Cocina con office</li>
+          <li>Dormitorio principal con baño en suite y balcón</li>
+          <li>Segundo dormitorio con baño y armarios</li>
+          <li>Recibidor con armarios empotrados</li>
+          <li>Escalera de caracol a la planta superior</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="plano-card">
+      <div class="plano-img"><img src="assets/planta2.webp" alt="Plano Planta 2" width="1600" height="960" loading="lazy" decoding="async"></div>
+      <div class="plano-info">
+        <h3>Planta 2 · Terraza y piscina</h3>
+        <ul>
+          <li>Piscina privada</li>
+          <li>Terraza panorámica</li>
+          <li>Cocina-comedor con despensa</li>
+          <li>Comedor y sala de estar</li>
+          <li>Sunroom acristalado</li>
+          <li>Baño completo con ducha</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SCRUB 3 · SUITE Y BAÑO ============ -->
+<section class="scrub" id="scrub3">
+  <div class="scrub-sticky">
+    <canvas id="canvas3" class="scrub-video" aria-hidden="true"></canvas>
+    <div class="scrub-vignette"></div>
+
+    <!-- Caption: dormitorio principal (0.06 – 0.34) -->
+    <div class="overlay caption caption-left" data-video="3" data-from="0.06" data-to="0.34">
+      <span class="cap-num">Dormitorio principal</span>
+      <h2>Una suite<br>con vestidor</h2>
+      <p>El dormitorio principal se abre a un vestidor de armarios y a su propio baño en suite, sin renunciar al balcón.</p>
+    </div>
+
+    <!-- Caption: baño en suite (0.42 – 0.72) -->
+    <div class="overlay caption caption-right" data-video="3" data-from="0.42" data-to="0.72">
+      <span class="cap-num">Baño en suite</span>
+      <h2>Baño de autor<br>en piedra natural</h2>
+      <p>Superficies de piedra oscura, doble lavabo tallado, ducha de obra acristalada e iluminación de ambiente.</p>
+    </div>
+
+    <!-- Caption: cierre (0.8 – 0.97) -->
+    <div class="overlay caption caption-left" data-video="3" data-from="0.80" data-to="0.97">
+      <span class="cap-num">Detalle</span>
+      <h2>Materiales<br>de alta gama</h2>
+      <p>Cada acabado está elegido para transmitir calma y exclusividad en el día a día.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERÍA ============ -->
+<section class="galeria" id="galeria">
+  <div class="section-head">
+    <p class="eyebrow">La casa en imágenes</p>
+    <h2>Galería</h2>
+  </div>
+
+  <div class="carousel">
+    <button class="car-arrow car-prev" id="carPrev" aria-label="Anterior">←</button>
+    <div class="car-viewport">
+      <div class="car-track" id="carTrack">
+        <div class="car-slide"><figure class="car-fig"><img src="assets/foto1.webp" alt="Balcón con el estadio Santiago Bernabéu de frente" loading="lazy" decoding="async"><figcaption>El Bernabéu, desde el balcón</figcaption></figure></div>
+        <div class="car-slide"><figure class="car-fig"><img src="assets/foto3.webp" alt="Fachada del estadio Santiago Bernabéu vista desde la vivienda" loading="lazy" decoding="async"><figcaption>El estadio, a pie de ventana</figcaption></figure></div>
+        <div class="car-slide"><figure class="car-fig"><img src="assets/foto5.webp" alt="Sunroom acristalado con vistas panorámicas de Madrid" loading="lazy" decoding="async"><figcaption>Sunroom con vistas panorámicas</figcaption></figure></div>
+        <div class="car-slide"><figure class="car-fig"><img src="assets/foto2.webp" alt="Vestidor con vitrinas iluminadas" loading="lazy" decoding="async"><figcaption>Vestidor con vitrinas iluminadas</figcaption></figure></div>
+        <div class="car-slide"><figure class="car-fig"><img src="assets/foto4.webp" alt="Baño de diseño con ducha de cromoterapia" loading="lazy" decoding="async"><figcaption>Baño de diseño con cromoterapia</figcaption></figure></div>
+        <div class="car-slide"><figure class="car-fig"><img src="assets/foto6.webp" alt="Vistas abiertas sobre los tejados de Madrid" loading="lazy" decoding="async"><figcaption>Madrid, a cielo abierto</figcaption></figure></div>
+        <div class="car-slide"><figure class="car-fig"><img src="assets/foto7.webp" alt="Atardecer sobre la Castellana y Torre Picasso" loading="lazy" decoding="async"><figcaption>Atardecer sobre la Castellana</figcaption></figure></div>
+      </div>
+    </div>
+    <button class="car-arrow car-next" id="carNext" aria-label="Siguiente">→</button>
+  </div>
+  <div class="car-dots" id="carDots"></div>
+</section>
+
+<!-- ============ FOOTER / CONTACTO ============ -->
+<footer class="footer" id="contacto">
+  <h2>Dúplex Bernabéu</h2>
+  <p>Junto al Estadio Santiago Bernabéu · Paseo de la Castellana, Madrid</p>
+  <a class="footer-cta" href="https://wa.me/34684221974?text=Hola%2C%20me%20interesa%20el%20d%C3%BAplex%20junto%20al%20Bernab%C3%A9u.%20Me%20gustar%C3%ADa%20solicitar%20una%20visita%20privada." target="_blank" rel="noopener">Solicitar visita privada</a>
+
+  <div class="footer-brand">
+    <p class="footer-brand-name">Collective</p>
+    <p class="footer-brand-role">Comercialización en exclusiva</p>
+    <p class="footer-phones">
+      <a href="tel:+34667422907">667&nbsp;42&nbsp;29&nbsp;07</a>
+      <span class="footer-phones-sep">·</span>
+      <a href="tel:+34684221974">684&nbsp;22&nbsp;19&nbsp;74</a>
+    </p>
+  </div>
+
+  <p class="footer-small">© 2026 Collective · Todos los derechos reservados</p>
+</footer>
+
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="main.js?v=5"></script>
+</body>
+</html>
