@@ -451,6 +451,7 @@ body {
   .nav { padding: 1rem 1.1rem; }
   .nav-brand { font-size: 0.72rem; letter-spacing: 0.28em; }
   .nav-cta { padding: 0.5rem 1rem; font-size: 0.65rem; }
+  .nav-cta-pre { display: none; }
 
   /* Los tramos de scroll se acortan: menos recorrido de pulgar por segundo de vídeo */
   #scrub1 { height: 380vh; }
